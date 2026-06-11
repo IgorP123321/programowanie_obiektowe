@@ -1,0 +1,6 @@
+services:
+  projektobiektowe:
+    image: projektobiektowe
+    build:
+      context: .
+      dockerfile: ./Dockerfile
